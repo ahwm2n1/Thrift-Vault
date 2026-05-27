@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ThriftVault – Premium Thrift Store | Branded Used Clothes Pakistan</title>
+  <meta name="description" content="Premium branded thrift clothes at ThriftVault — Polo shirts, Crew Necks, T-shirts, Jeans. Ralph Lauren, Nike, Tommy Hilfiger & more. COD all over Pakistan." />
+  
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  
+  <!-- Google Fonts: Bebas Neue + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== TOP BAR ===== -->
+<div class="top-bar" id="topBar">
+  <div class="top-bar__inner">
+    <span class="top-bar__text">
+      <i class="fa-solid fa-truck-fast"></i>
+      FREE SHIPPING ON ORDERS OVER RS. 6,000 &nbsp;|&nbsp; COD AVAILABLE ALL OVER PAKISTAN
+    </span>
+  </div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="mainHeader">
+  <div class="header__inner container">
+    <a href="index.html" class="header__logo">
+      <img class="logo" src="images/logo-main.png" alt="ThriftVault">
+    </a>
+    <nav class="header__nav" id="desktopNav">
+      <ul class="nav__list">
+        <li><a href="index.html" class="nav__link active">Home</a></li>
+        <li><a href="shop.html" class="nav__link">Shop</a></li>
+        <li><a href="shop.html?filter=sale" class="nav__link nav__link--sale">Sale</a></li>
+        <li class="nav__item--dropdown">
+          <a href="shop.html?gender=men" class="nav__link">Men <i class="fa-solid fa-chevron-down fa-xs"></i></a>
+          <ul class="dropdown">
+            <li><a href="shop.html?cat=polo">Polo Shirts</a></li>
+            <li><a href="shop.html?cat=crew">Crew Necks</a></li>
+            <li><a href="shop.html?cat=tshirt">T-Shirts</a></li>
+            <li><a href="shop.html?cat=jeans">Jeans</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html" class="nav__link">About Us</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header__icons">
+      <button class="icon-btn" id="searchToggleBtn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <a href="login.html" class="icon-btn" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+      <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i><span class="badge" id="wishlistCount">0</span></a>
+      <a href="cart.html" class="icon-btn" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge" id="cartCount">0</span></a>
+      <button class="icon-btn hamburger" id="hamburgerBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <div class="search-bar__inner container">
+      <form action="search.html" method="GET" class="search-bar__form">
+        <input type="text" name="q" placeholder="Search for brands, products..." class="search-bar__input" id="searchInput" />
+        <button type="submit" class="search-bar__btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </form>
+      <button class="search-bar__close" id="searchCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu__header"><span class="logo-text">ThriftVault</span><button class="icon-btn" id="mobileMenuClose"><i class="fa-solid fa-xmark"></i></button></div>
+  <nav class="mobile-menu__nav">
+    <ul>
+      <li><a href="index.html">Home</a></li><li><a href="shop.html">Shop All</a></li><li><a href="shop.html?filter=sale" class="sale-link">Sale</a></li>
+      <li><a href="shop.html?cat=polo">Polo Shirts</a></li><li><a href="shop.html?cat=crew">Crew Necks</a></li>
+      <li><a href="shop.html?cat=tshirt">T-Shirts</a></li><li><a href="shop.html?cat=jeans">Jeans</a></li>
+      <li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ / Size Guide</a></li>
+    </ul>
+  </nav>
+</div>
+<div class="mobile-menu__overlay" id="mobileOverlay"></div>
+
+<main id="MainContent">
+
+  <!-- Hero Slider -->
+  <section class="hero-slider" id="heroSlider">
+    <div class="slider__track" id="sliderTrack">
+      <div class="slide" style="background-image: url(images/poster1.jpg);">
+  
+      </div>
+      <div class="slide" style="background-image: url(images/poster2.jpg);">
+       
+      </div>
+      <div class="slide" style="background-image: url(images/poster3.jpg);">
+
+      </div>
+    </div>
+    <button class="slider__arrow slider__arrow--prev" id="sliderPrev"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="slider__arrow slider__arrow--next" id="sliderNext"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="slider__dots"><button class="dot active" data-index="0"></button><button class="dot" data-index="1"></button><button class="dot" data-index="2"></button></div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories section">
+    <div class="container">
+      <div class="categories__grid">
+        <a href="shop.html?cat=polo" class="category-card"><div class="category-card__img-wrap"><img src="https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80" alt="Polo Shirts" loading="lazy" /></div><div class="category-card__overlay"><span class="category-card__label">Polo Shirts</span><span class="category-card__cta">Shop Now <i class="fa-solid fa-arrow-right"></i></span></div></a>
+        <a href="shop.html?cat=tshirt" class="category-card"><div class="category-card__img-wrap"><img src="images/cate2.jpg" alt="T-Shirts" loading="lazy" /></div><div class="category-card__overlay"><span class="category-card__label">T-Shirts & Crew</span><span class="category-card__cta">Shop Now <i class="fa-solid fa-arrow-right"></i></span></div></a>
+        <a href="shop.html?cat=jeans" class="category-card"><div class="category-card__img-wrap"><img src="images/cate3.jpg" alt="Jeans" loading="lazy" /></div><div class="category-card__overlay"><span class="category-card__label">Jeans</span><span class="category-card__cta">Shop Now <i class="fa-solid fa-arrow-right"></i></span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals (Redesigned product cards with bottom icons) -->
+  <section class="products-section section" id="newArrivals">
+    <div class="container">
+      <div class="section__header"><h2 class="section__title">New Arrivals</h2><a href="shop.html" class="section__link">View All <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="products-grid" id="newArrivalsGrid">
+        <!-- Product 1 -->
+        <div class="product-card" data-id="1" data-name="Ralph Lauren Polo - Navy" data-price="2500" data-original="3500" data-image="images/products001.jpg" data-image2="images/products002.jpg" data-brand="Ralph Lauren" data-sizes='["S","M","L","XL"]'>
+          <div class="product-card__img-wrap"><span class="badge--new">NEW</span><img class="img-primary" src="images/products003.jpg" alt="Ralph Lauren Polo"><img class="img-secondary" src="images/products004.jpg" alt="Ralph Lauren back"><div class="product-card__icons"><button class="icon-quick-view" data-id="1" title="Quick View"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="1" title="Wishlist"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="1" title="Add to Cart"><i class="fa-solid fa-bag-shopping"></i></button></div></div>
+          <div class="product-card__info"><span class="product-brand">Ralph Lauren</span><h3 class="product-name"><a href="product.html?id=1">Polo Shirt – Navy Blue</a></h3><div class="product-price"><span class="price-original">Rs. 3,500</span><span class="price-sale">Rs. 2,500</span></div></div>
+        </div>
+        <!-- Product 2 -->
+        <div class="product-card" data-id="2" data-name="Tommy Hilfiger Crew Neck - White" data-price="1800" data-original="2800" data-image="images/products005.jpg" data-image2="images/products006.jpg" data-brand="Tommy Hilfiger" data-sizes='["S","M","L","XL"]'>
+          <div class="product-card__img-wrap"><span class="badge--new">NEW</span><img class="img-primary" src="images/products007.jpg" alt="Tommy Hilfiger"><img class="img-secondary" src="images/products008.jpg" alt="Tommy back"><div class="product-card__icons"><button class="icon-quick-view" data-id="2"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="2"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="2"><i class="fa-solid fa-bag-shopping"></i></button></div></div>
+          <div class="product-card__info"><span class="product-brand">Tommy Hilfiger</span><h3 class="product-name"><a href="product.html?id=2">Crew Neck – White</a></h3><div class="product-price"><span class="price-original">Rs. 2,800</span><span class="price-sale">Rs. 1,800</span></div></div>
+        </div>
+        <!-- Product 3 -->
+        <div class="product-card" data-id="3" data-name="Nike T-Shirt - Black" data-price="1200" data-original="0" data-image="images/products009.jpg" data-image2="images/products010.jpg" data-brand="Nike" data-sizes='["S","M","L","XL"]'>
+          <div class="product-card__img-wrap"><img class="img-primary" src="images/products009.jpg" alt="Nike T-Shirt"><img class="img-secondary" src="images/products010.jpg" alt="Nike back"><div class="product-card__icons"><button class="icon-quick-view" data-id="3"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="3"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="3"><i class="fa-solid fa-bag-shopping"></i></button></div></div>
+          <div class="product-card__info"><span class="product-brand">Nike</span><h3 class="product-name"><a href="product.html?id=3">Graphic T-Shirt – Black</a></h3><div class="product-price"><span class="price-sale">Rs. 1,200</span></div></div>
+        </div>
+        <!-- Product 4 -->
+        <div class="product-card" data-id="4" data-name="Armani Exchange Polo - Olive" data-price="2200" data-original="3200" data-image="images/products011.jpg" data-image2="images/products012.jpg" data-brand="Armani Exchange" data-sizes='["M","L","XL"]'>
+          <div class="product-card__img-wrap"><span class="badge--new">NEW</span><img class="img-primary" src="images/products011.jpg" alt="Armani Polo"><img class="img-secondary" src="images/products012.jpg" alt="Armani back"><div class="product-card__icons"><button class="icon-quick-view" data-id="4"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="4"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id("4")><i class("fa-solid fa-bag-shopping")></i></button></div></div>
+          <div class "product-card__info"><span class "product-brand">Armani Exchange</span><h3 class "product-name"><a href "product.html?id=4">Polo Shirt – Olive</a></h3><div class "product-price"><span class "price-original">Rs. 3,200</span><span class "price-sale">Rs. 2,200</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sale Section (more products to increase line count) -->
+  <section class="sale-section section">
+    <div class="container">
+      <div class="section__header"><h2 class="section__title section__title--sale">Sale Items</h2><a href="shop.html?filter=sale" class="section__link">View All Sale <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="products-grid" id="saleGrid">
+        <!-- Sale 1 -->
+        <div class="product-card" data-id="5" data-name="Zara Slim Jeans - Indigo" data-price="1500" data-original="3000" data-image="images/products013.jpg" data-image2="images/products014.jpg" data-brand="Zara" data-sizes='["30","32","34","36"]'>
+          <div class="product-card__img-wrap"><span class="badge--sale">SALE</span><img class="img-primary" src="images/products015.jpg" alt="Zara Jeans"><img class="img-secondary" src="images/products016.jpg" alt="Zara Jeans back"><div class="product-card__icons"><button class="icon-quick-view" data-id="5"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="5"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="5"><i class="fa-solid fa-bag-shopping"></i></button></div></div>
+          <div class="product-card__info"><span class="product-brand">Zara</span><h3 class="product-name"><a href="product.html?id=5">Slim Fit Jeans – Indigo</a></h3><div class="product-price"><span class="price-original">Rs. 3,000</span><span class="price-sale">Rs. 1,500</span></div></div>
+        </div>
+        <!-- Sale 2 -->
+        <div class="product-card" data-id="6" data-name="Adidas T-Shirt - Grey" data-price="1000" data-original="2000" data-image="images/products017.jpg" data-image2="images/products018.jpg" data-brand="Adidas" data-sizes='["S","M","L","XL"]'>
+          <div class="product-card__img-wrap"><span class="badge--sale">SALE</span><img class="img-primary" src="images/products017.jpg" alt="Adidas Grey"><img class="img-secondary" src="images/products018.jpg" alt="Adidas back"><div class="product-card__icons"><button class="icon-quick-view" data-id="6"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="6"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="6"><i class="fa-solid fa-bag-shopping"></i></button></div></div>
+          <div class="product-card__info"><span class="product-brand">Adidas</span><h3 class="product-name"><a href="product.html?id=6">Classic T-Shirt – Grey</a></h3><div class="product-price"><span class="price-original">Rs. 2,000</span><span class="price-sale">Rs. 1,000</span></div></div>
+        </div>
+        <!-- Sale 3 -->
+        <div class="product-card" data-id="7" data-name="G2000 Polo - Maroon" data-price="1300" data-original="2500" data-image="images/products019.jpg" data-image2="images/products020.jpg" data-brand="G2000" data-sizes='["S","M","L"]'>
+          <div class="product-card__img-wrap"><span class="badge--sale">SALE</span><img class="img-primary" src="images/products019.jpg" alt="G2000 Polo"><img class="img-secondary" src="images/products020.jpg" alt="G2000 back"><div class="product-card__icons"><button class="icon-quick-view" data-id="7"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="7"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="7"><i class="fa-solid fa-bag-shopping"></i></button></div></div>
+          <div class="product-card__info"><span class="product-brand">G2000</span><h3 class="product-name"><a href="product.html?id=7">Business Polo – Maroon</a></h3><div class="product-price"><span class="price-original">Rs. 2,500</span><span class="price-sale">Rs. 1,300</span></div></div>
+        </div>
+        <!-- Sale 4 -->
+        <div class="product-card" data-id="8" data-name="Ralph Lauren Crew Neck - Burgundy" data-price="2000" data-original="3500" data-image="images/products021.jpg" data-image2="images/products022.jpg" data-brand="Ralph Lauren" data-sizes='["M","L","XL"]'>
+          <div class="product-card__img-wrap"><span class="badge--sale">SALE</span><img class="img-primary" src="images/products021.jpg" alt="RL Burgundy"><img class="img-secondary" src="images/products022.jpg" alt="RL back"><div class("product-card__icons")><button class("icon-quick-view") data-id("8")><i class("fa-regular fa-eye")></i></button><button class("icon-wishlist") data-id("8")><i class("fa-regular fa-heart")></i></button><button class("icon-add-cart") data-id("8")><i class("fa-solid fa-bag-shopping")></i></button></div></div>
+          <div class="product-card__info"><span class="product-brand">Ralph Lauren</span><h3 class="product-name"><a href="product.html?id=8">Crew Neck – Burgundy</a></h3><div class="product-price"><span class="price-original">Rs. 3,500</span><span class="price-sale">Rs. 2,000</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Men's Collection (extra 4 cards) -->
+  <section class="products-section section" id="mensCollection">
+    <div class="container">
+      <div class="section__header"><h2 class="section__title">Men's Collection</h2><a href="shop.html?gender=men" class="section__link">View All Men's <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="products-grid">
+        <div class="product-card" data-id="9" data-name="Tommy Hilfiger Polo - Sky Blue" data-price="2800" data-original="0" data-image="images/products023.jpg" data-image2="images/products024.jpg" data-brand="Tommy Hilfiger" data-sizes='["S","M","L","XL"]'><div class="product-card__img-wrap"><img class="img-primary" src="images/products025.jpg" alt="Tommy Sky"><img class="img-secondary" src="images/products026.jpg" alt="Tommy back"><div class="product-card__icons"><button class="icon-quick-view" data-id="9"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="9"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="9"><i class="fa-solid fa-bag-shopping"></i></button></div></div><div class="product-card__info"><span class="product-brand">Tommy Hilfiger</span><h3 class="product-name"><a href="product.html?id=9">Polo Shirt – Sky Blue</a></h3><div class="product-price"><span class="price-sale">Rs. 2,800</span></div></div></div>
+        <div class="product-card" data-id="10" data-name="Nike Slim Jeans - Dark Blue" data-price="1800" data-original="2800" data-image="images/products027.jpg" data-image2="images/products028.jpg" data-brand="Nike" data-sizes='["30","32","34"]'><div class="product-card__img-wrap"><span class="badge--sale">SALE</span><img class="img-primary" src="images/products029.jpg" alt="Nike Jeans"><img class="img-secondary" src="images/products030.jpg" alt="Nike back"><div class="product-card__icons"><button class="icon-quick-view" data-id="10"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="10"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="10"><i class="fa-solid fa-bag-shopping"></i></button></div></div><div class="product-card__info"><span class="product-brand">Nike</span><h3 class="product-name"><a href="product.html?id=10">Slim Jeans – Dark Blue</a></h3><div class="product-price"><span class="price-original">Rs. 2,800</span><span class="price-sale">Rs. 1,800</span></div></div></div>
+        <div class="product-card" data-id="11" data-name="Armani Exchange Crew Neck - Black" data-price="2400" data-original="0" data-image="images/products031.jpg" data-image2="images/products032.jpg" data-brand="Armani Exchange" data-sizes='["S","M","L","XL"]'><div class="product-card__img-wrap"><span class="badge--new">NEW</span><img class="img-primary" src="images/products033.jpg" alt="AX Black"><img class="img-secondary" src="images/products034.jpg" alt="AX back"><div class="product-card__icons"><button class="icon-quick-view" data-id="11"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="11"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="11"><i class="fa-solid fa-bag-shopping"></i></button></div></div><div class="product-card__info"><span class="product-brand">Armani Exchange</span><h3 class="product-name"><a href="product.html?id=11">Crew Neck – Black</a></h3><div class="product-price"><span class="price-sale">Rs. 2,400</span></div></div></div>
+        <div class="product-card" data-id="12" data-name="Adidas Polo - White" data-price="1500" data-original="2500" data-image="images/products035.jpg" data-image2="images/products036.jpg" data-brand="Adidas" data-sizes='["S","M","L"]'><div class="product-card__img-wrap"><span class="badge--sale">SALE</span><img class="img-primary" src="images/products037.jpg" alt="Adidas White"><img class="img-secondary" src="images/products038.jpg" alt="Adidas back"><div class="product-card__icons"><button class="icon-quick-view" data-id="12"><i class="fa-regular fa-eye"></i></button><button class="icon-wishlist" data-id="12"><i class="fa-regular fa-heart"></i></button><button class="icon-add-cart" data-id="12"><i class="fa-solid fa-bag-shopping"></i></button></div></div><div class="product-card__info"><span class="product-brand">Adidas</span><h3 class="product-name"><a href="product.html?id=12">Sport Polo – White</a></h3><div class="product-price"><span class="price-original">Rs. 2,500</span><span class="price-sale">Rs. 1,500</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands Strip -->
+  <section class="brands-section section"><div class="container"><h2 class="section__title section__title--center">Brands We Carry</h2><div class="brands-strip"><span class="brand-item">Ralph Lauren</span><span class="brand-item">Tommy Hilfiger</span><span class="brand-item">Nike</span><span class="brand-item">Armani Exchange</span><span class="brand-item">Adidas</span><span class="brand-item">Zara</span><span class="brand-item">G2000</span></div></div></section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section section"><div class="container"><div class="newsletter__inner"><div class="newsletter__text"><h2 class="newsletter__title">Stay in the Loop</h2><p class="newsletter__sub">New bales arrive weekly. Subscribe for restocks and exclusive deals.</p></div><form class="newsletter__form" id="newsletterForm"><div class="newsletter__input-wrap"><input type="email" placeholder="Your email address" class="newsletter__input" required /><button type="submit" class="btn btn--black">Subscribe</button></div><p class="newsletter__success" id="newsletterSuccess" style="display:none;"><i class="fa-solid fa-circle-check"></i> You're subscribed!</p></form></div></div></section>
+</main>
+
+<!-- Footer -->
+<footer class="footer"><div class="container"><div class="footer__grid"><div class="footer__col footer__col--brand"><a href="index.html" class="footer__logo">ThriftVault</a><p class="footer__about">Premium branded thrift store based in Kotla Arab Ali Khan, Gujrat. Grade-A sourced from Lahore Landa Bazaar.</p><div class="footer__social"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook-f"></i></a><a href="#"><i class="fa-brands fa-whatsapp"></i></a><a href="#"><i class="fa-brands fa-tiktok"></i></a></div></div><div class="footer__col"><h4 class="footer__heading">Quick Links</h4><ul class="footer__links"><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop All</a></li><li><a href="shop.html?filter=sale">Sale</a></li><li><a href="about.html">About Us</a></li><li><a href="faq.html">FAQ / Size Guide</a></li></ul></div><div class="footer__col"><h4 class="footer__heading">Customer Service</h4><ul class="footer__links"><li><a href="faq.html">FAQ</a></li><li><a href="faq.html#shipping">Shipping Info</a></li><li><a href="faq.html#returns">Return Policy</a></li><li><a href="faq.html#size-guide">Size Guide</a></li><li><a href="contact.html">Contact Us</a></li></ul></div><div class="footer__col"><h4 class="footer__heading">Contact</h4><ul class="footer__contact"><li><i class="fa-solid fa-location-dot"></i> Kotla Arab Ali Khan, Gujrat, Punjab</li><li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/923001234567">+92 300 1234567</a></li><li><i class="fa-regular fa-envelope"></i> <a href="mailto:info@thriftvault.pk">info@thriftvault.pk</a></li></ul><div class="footer__delivery"><p class="footer__delivery-title">Delivery Partners</p><div class="footer__delivery-partners"><span>TCS</span><span>Leopard</span><span>Postex</span></div></div></div></div><div class="footer__bottom"><p class="footer__copy">&copy; 2025 ThriftVault. All Rights Reserved. Made with <i class="fa-solid fa-heart" style="color:#e53935;"></i> in Pakistan.</p><div class="footer__payment"><span class="payment-icon"><i class="fa-solid fa-money-bill-wave"></i> Cash on Delivery</span></div></div></div></footer>
+
+<!-- Quick View Modal -->
+<div class="modal-overlay" id="quickViewOverlay"><div class="modal" id="quickViewModal"><button class="modal__close" id="modalClose"><i class="fa-solid fa-xmark"></i></button><div class="modal__body"><div class="modal__img-wrap"><img src="" alt="" id="modalImage" /></div><div class="modal__info"><span class="modal__brand" id="modalBrand"></span><h2 class="modal__name" id="modalName"></h2><div class="modal__price" id="modalPriceWrap"><span class="price-original" id="modalOriginal"></span><span class="price-sale" id="modalPrice"></span></div><div class="modal__sizes"><label class="modal__label">Size</label><div class="size-btns" id="modalSizes"></div></div><div class="modal__quantity"><label class="modal__label">Quantity</label><div class="qty-selector"><button class="qty-btn" id="qtyMinus">−</button><input type="number" value="1" min="1" max="10" id="qtyInput" class="qty-input" /><button class="qty-btn" id="qtyPlus">+</button></div></div><div class="modal__btns"><button class="btn btn--black btn--full" id="modalAddCart"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button><button class="btn btn--outline btn--full" id="modalWishlist"><i class="fa-regular fa-heart"></i> Add to Wishlist</button></div><a href="" id="modalDetailLink" class="modal__detail-link">View Full Details →</a></div></div></div></div>
+
+<div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i><span id="toastMsg">Item added</span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
